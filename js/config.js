@@ -16,7 +16,7 @@ const SITE_CONFIG = {
     company:{
         name:"The Family Tours",
         country:"República Dominicana",
-        whatsapp:"18090000000",
+        whatsapp:"18099076826",
         email:"info@thefamilytours.com",
         address:"República Dominicana",
         logo: "assets/img/logo.png",
