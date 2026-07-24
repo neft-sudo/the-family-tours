@@ -1,0 +1,158 @@
+/*
+==================================================
+THE FAMILY TOURS
+HERO
+==================================================
+*/
+
+.hero{
+    position:relative;
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    background-image:url("../assets/img/hero-bg.jpg");
+    background-position:center;
+    background-repeat:no-repeat;
+    background-size:cover;
+    padding-top:var(--header-height);
+}
+
+.hero-overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        90deg,
+        rgba(0,0,0,.78) 0%,
+        rgba(0,0,0,.60) 50%,
+        rgba(0,0,0,.30) 100%
+    );
+    z-index:1;
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    color:var(--white);
+    max-width:760px;
+    padding-top:100px;
+    padding-bottom:80px;
+    text-align:left; /* Alineación forzada a la izquierda */
+    margin-left:0;
+}
+
+/*=====================================
+BADGE
+=====================================*/
+
+.hero-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:10px 20px;
+    margin-bottom:30px;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,.18);
+    border-radius:50px;
+    color:var(--white);
+    font-size:.85rem;
+    font-weight:600;
+    letter-spacing:.8px;
+    text-transform:uppercase;
+}
+
+.hero-badge::before{
+    content:"";
+    width:10px;
+    height:10px;
+    border-radius:50%;
+    background:var(--secondary);
+}
+
+/*=====================================
+TÍTULO
+=====================================*/
+
+.hero h1{
+    color:var(--white);
+    font-size:clamp(2.5rem, 5.5vw, 5.2rem);
+    font-weight:900;
+    line-height:1.08;
+    text-transform:uppercase;
+    letter-spacing:-1.5px;
+    margin-bottom:30px;
+    text-align:left;
+}
+
+/*=====================================
+PÁRRAFO
+=====================================*/
+
+.hero p{
+    max-width:620px;
+    color:rgba(255,255,255,.88);
+    font-size:1.15rem;
+    line-height:1.8;
+    margin-bottom:40px;
+    text-align:left;
+}
+
+/*=====================================
+BOTONES (ALINEADOS A LA IZQUIERDA)
+=====================================*/
+
+.hero-buttons{
+    display:flex;
+    align-items:center;
+    justify-content:flex-start; /* Forzado a la izquierda */
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.hero-buttons .btn{
+    min-width:200px;
+    height:56px;
+    font-size:1rem;
+    font-weight:700;
+}
+
+.hero-buttons .btn-primary{
+    box-shadow:0 15px 35px rgba(46,125,50,.35);
+}
+
+.hero-buttons .btn-primary:hover{
+    transform:translateY(-5px);
+}
+
+.hero-buttons .btn-outline{
+    border:2px solid rgba(255,255,255,.85);
+}
+
+.hero-buttons .btn-outline:hover{
+    background:var(--white);
+    color:var(--dark);
+}
+
+/*=====================================
+ANIMACIÓN ENTRADA
+=====================================*/
+
+.hero-content>*{
+    opacity:0;
+    transform:translateY(35px);
+    animation:heroFade .8s ease forwards;
+}
+
+.hero-content>*:nth-child(1){ animation-delay:.15s; }
+.hero-content>*:nth-child(2){ animation-delay:.30s; }
+.hero-content>*:nth-child(3){ animation-delay:.45s; }
+.hero-content>*:nth-child(4){ animation-delay:.60s; }
+
+@keyframes heroFade{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}

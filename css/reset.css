@@ -1,0 +1,564 @@
+/*
+==================================================
+THE FAMILY TOURS
+RESET + ESTILOS GLOBALES
+==================================================
+*/
+
+/*==============================
+    RESET
+==============================*/
+
+*,
+*::before,
+*::after{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:var(--font-family);
+
+    background:var(--background);
+
+    color:var(--text-color);
+
+    font-size:16px;
+
+    line-height:1.6;
+
+    overflow-x:hidden;
+
+    text-rendering:optimizeLegibility;
+
+    -webkit-font-smoothing:antialiased;
+
+}
+
+/*==============================
+    SELECCIÓN
+==============================*/
+
+::selection{
+
+    background:var(--primary);
+
+    color:var(--white);
+
+}
+
+/*==============================
+    SCROLLBAR
+==============================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:var(--gray-200);
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--primary-dark);
+
+}
+
+/*==============================
+    IMÁGENES
+==============================*/
+
+img{
+
+    display:block;
+
+    max-width:100%;
+
+    height:auto;
+
+}
+
+/*==============================
+    ENLACES
+==============================*/
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/*==============================
+    LISTAS
+==============================*/
+
+ul,
+ol{
+
+    list-style:none;
+
+}
+
+/*==============================
+    BOTONES
+==============================*/
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    background:none;
+
+    font-family:inherit;
+
+}
+
+/*==============================
+    INPUTS
+==============================*/
+
+input,
+select,
+textarea{
+
+    font-family:inherit;
+
+    outline:none;
+
+}
+
+/*==============================
+    CONTENEDOR GENERAL
+==============================*/
+
+.container{
+
+    width:100%;
+
+    max-width:var(--container-width);
+
+    margin:auto;
+
+    padding-left:var(--container-padding);
+
+    padding-right:var(--container-padding);
+
+}
+
+/*==============================
+    SECCIONES
+==============================*/
+
+section{
+
+    position:relative;
+
+    padding:90px 0;
+
+}
+
+/*==============================
+    TITULOS
+==============================*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    color:var(--heading-color);
+
+    font-weight:var(--bold);
+
+    line-height:1.2;
+
+}
+
+h1{
+
+    font-size:var(--font-size-5xl);
+
+}
+
+h2{
+
+    font-size:var(--font-size-3xl);
+
+}
+
+h3{
+
+    font-size:var(--font-size-xl);
+
+}
+
+p{
+
+    color:var(--text-color);
+
+}
+
+/*==============================
+    TITULO DE SECCIONES
+==============================*/
+
+.section-title{
+
+    max-width:700px;
+
+    margin:0 auto 60px;
+
+    text-align:center;
+
+}
+
+.section-title span{
+
+    display:inline-block;
+
+    color:var(--primary);
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    margin-bottom:12px;
+
+}
+
+.section-title h2{
+
+    margin-bottom:20px;
+
+}
+
+.section-title p{
+
+    color:var(--text-light);
+
+}
+
+.section-title.light span{
+
+    color:var(--secondary);
+
+}
+
+.section-title.light h2{
+
+    color:var(--white);
+
+}
+
+.section-title.light p{
+
+    color:rgba(255,255,255,.8);
+
+}
+
+/*==============================
+    BOTONES
+==============================*/
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    min-width:170px;
+
+    height:var(--button-height);
+
+    padding:0 28px;
+
+    border-radius:var(--button-radius);
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:var(--shadow-md);
+
+}
+
+.btn-primary{
+
+    background:var(--primary);
+
+    color:var(--white);
+
+}
+
+.btn-primary:hover{
+
+    background:var(--primary-dark);
+
+}
+
+.btn-secondary{
+
+    background:var(--white);
+
+    color:var(--primary);
+
+    border:2px solid var(--primary);
+
+}
+
+.btn-secondary:hover{
+
+    background:var(--primary);
+
+    color:var(--white);
+
+}
+
+.btn-outline{
+
+    background:transparent;
+
+    border:2px solid var(--white);
+
+    color:var(--white);
+
+}
+
+.btn-outline:hover{
+
+    background:var(--white);
+
+    color:var(--dark);
+
+}
+
+.btn-whatsapp{
+
+    background:#25D366;
+
+    color:#fff;
+
+}
+
+.btn-whatsapp:hover{
+
+    background:#1fb95b;
+
+}
+
+/*==============================
+    UTILIDADES
+==============================*/
+
+.text-center{
+
+    text-align:center;
+
+}
+
+.mt-1{
+
+    margin-top:20px;
+
+}
+
+.mt-2{
+
+    margin-top:40px;
+
+}
+
+.mt-3{
+
+    margin-top:60px;
+
+}
+
+.mb-1{
+
+    margin-bottom:20px;
+
+}
+
+.mb-2{
+
+    margin-bottom:40px;
+
+}
+
+.mb-3{
+
+    margin-bottom:60px;
+
+}
+
+/*==============================
+    ANIMACIONES
+==============================*/
+
+.fade-up{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:.8s ease;
+
+}
+
+.fade-up.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/*==============================
+    LOADER
+==============================*/
+
+.loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:var(--z-loader);
+
+}
+
+.loader-spinner{
+
+    width:55px;
+
+    height:55px;
+
+    border:6px solid var(--gray-200);
+
+    border-top-color:var(--primary);
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/*==============================
+    SCROLL TOP
+==============================*/
+
+.scroll-top{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    font-size:22px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:var(--shadow-lg);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:var(--transition);
+
+    z-index:900;
+
+}
+
+.scroll-top.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+.scroll-top:hover{
+
+    transform:translateY(-5px);
+
+    background:var(--primary-dark);
+
+}

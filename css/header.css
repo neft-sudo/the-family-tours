@@ -1,0 +1,181 @@
+/*
+==================================================
+THE FAMILY TOURS
+HEADER (CORREGIDO Y DISTRIBUIDO)
+==================================================
+*/
+
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:var(--header-height);
+    z-index:var(--z-header);
+    transition:all .35s ease;
+    background:transparent;
+    padding: 10px 0;
+}
+
+.header.scrolled{
+    background:rgba(255,255,255,.98);
+    backdrop-filter:blur(12px);
+    box-shadow:var(--shadow-sm);
+    padding: 5px 0;
+}
+
+/* Distribución correcta de lado a lado */
+.header-container{
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content: space-between; /* Extremo a extremo */
+    gap: 20px;
+}
+
+/*=====================================
+LOGO MÁS GRANDE Y ELEGANTE
+=====================================*/
+
+.logo{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+    background:#ffffff;
+    padding:10px 22px;
+    border-radius:18px; /* Cápsula suave rectangular */
+    box-shadow:0 6px 20px rgba(0,0,0,.18);
+    transition:var(--transition);
+}
+
+.logo img{
+    width: 170px; /* Tamaño por defecto bien visible */
+    height: auto;
+    max-height: 60px;
+    object-fit: contain;
+    transition: var(--transition);
+}
+
+.header.scrolled .logo{
+    box-shadow: var(--shadow-sm);
+    padding: 6px 18px;
+}
+
+.header.scrolled .logo img{
+    width: 140px;
+    max-height: 48px;
+}
+
+/*=====================================
+NAVEGACIÓN CENTRADA
+=====================================*/
+
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-grow:1;
+}
+
+.nav-list{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:35px; /* Espaciado amplio e independiente */
+    margin:0;
+    padding:0;
+}
+
+.nav-list a{
+    position:relative;
+    color:var(--white);
+    font-weight:700;
+    font-size:1rem;
+    letter-spacing:.5px;
+    transition:var(--transition);
+    white-space:nowrap;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5); /* Sombra para resaltar sobre el fondo */
+}
+
+.header.scrolled .nav-list a{
+    color:var(--heading-color);
+    text-shadow: none;
+}
+
+/* Línea inferior decorativa */
+.nav-list a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:3px;
+    background:var(--secondary);
+    border-radius:2px;
+    transition:.35s;
+}
+
+.nav-list a:hover::after{
+    width:100%;
+}
+
+.nav-list a:hover{
+    color:var(--secondary);
+}
+
+.header.scrolled .nav-list a:hover{
+    color:var(--primary);
+}
+
+/*=====================================
+BOTÓN WHATSAPP (DERECHA)
+=====================================*/
+
+.btn-whatsapp{
+    min-width:160px;
+    font-weight:700;
+    box-shadow:var(--shadow-sm);
+    flex-shrink:0;
+}
+
+.btn-whatsapp:hover{
+    transform:translateY(-3px);
+}
+
+/*=====================================
+BOTÓN MENÚ MÓVIL
+=====================================*/
+
+.menu-button{
+    display:none;
+    width:48px;
+    height:48px;
+    border-radius:12px;
+    background:rgba(255,255,255,.20);
+    color:var(--white);
+    font-size:26px;
+    transition:var(--transition);
+}
+
+.header.scrolled .menu-button{
+    color:var(--heading-color);
+    background:var(--gray-100);
+}
+
+.menu-button:hover{
+    transform:scale(1.05);
+}
+
+/* LINK ACTIVO */
+.nav-list a.active{
+    color:var(--secondary);
+}
+
+.header.scrolled .nav-list a.active{
+    color:var(--primary);
+}
+
+body{
+    padding-top:0;
+}

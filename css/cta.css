@@ -1,0 +1,264 @@
+/*
+==================================================
+THE FAMILY TOURS
+CALL TO ACTION
+==================================================
+*/
+
+.cta{
+
+    position:relative;
+
+    background:var(--gray-100);
+
+    overflow:hidden;
+
+}
+
+.cta::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-180px;
+
+    right:-180px;
+
+    width:450px;
+
+    height:450px;
+
+    border-radius:50%;
+
+    background:rgba(46,125,50,.05);
+
+}
+
+.cta-wrapper{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+/*=====================================
+LADO IZQUIERDO
+=====================================*/
+
+.cta-left span{
+
+    display:inline-block;
+
+    margin-bottom:18px;
+
+    color:var(--primary);
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+}
+
+.cta-left h2{
+
+    margin-bottom:25px;
+
+    font-size:3rem;
+
+    line-height:1.2;
+
+}
+
+.cta-left p{
+
+    max-width:520px;
+
+    color:var(--text-light);
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+
+}
+
+/*=====================================
+LADO DERECHO
+=====================================*/
+
+.cta-right{
+
+    display:grid;
+
+    grid-template-columns:1fr;
+
+    gap:30px;
+
+}
+
+/*=====================================
+TARJETA
+=====================================*/
+
+.contact-card{
+
+    background:var(--white);
+
+    border-radius:24px;
+
+    padding:35px;
+
+    box-shadow:var(--shadow-md);
+
+    transition:var(--transition);
+
+    border:1px solid rgba(0,0,0,.05);
+
+}
+
+.contact-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow-xl);
+
+}
+
+.contact-card h3{
+
+    margin-bottom:15px;
+
+    color:var(--heading-color);
+
+}
+
+.contact-card p{
+
+    margin-bottom:25px;
+
+    color:var(--text-light);
+
+    line-height:1.8;
+
+}
+
+/*=====================================
+BOTONES
+=====================================*/
+
+.contact-card .btn{
+
+    width:100%;
+
+}
+
+/*=====================================
+EFECTO HOVER
+=====================================*/
+
+.contact-card:hover .btn-primary{
+
+    background:var(--primary-dark);
+
+}
+
+.contact-card:hover .btn-secondary{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/*=====================================
+ANIMACIÓN
+=====================================*/
+
+.contact-card{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    animation:ctaFade .8s ease forwards;
+
+}
+
+.contact-card:nth-child(1){
+
+    animation-delay:.20s;
+
+}
+
+.contact-card:nth-child(2){
+
+    animation-delay:.40s;
+
+}
+
+@keyframes ctaFade{
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=====================================
+RESPONSIVE
+=====================================*/
+
+@media(max-width:992px){
+
+    .cta-wrapper{
+
+        grid-template-columns:1fr;
+
+        gap:45px;
+
+    }
+
+    .cta-left{
+
+        text-align:center;
+
+    }
+
+    .cta-left p{
+
+        margin:auto;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .cta-left h2{
+
+        font-size:2.2rem;
+
+    }
+
+    .contact-card{
+
+        padding:28px;
+
+    }
+
+}

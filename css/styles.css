@@ -1,0 +1,42 @@
+/*
+======================================================
+The Family Tours
+Archivo principal de estilos
+------------------------------------------------------
+Este archivo únicamente importa todos los módulos CSS.
+No se escriben estilos aquí.
+======================================================
+*/
+
+/* Variables globales */
+@import url("variables.css");
+
+/* Reset y configuración base */
+@import url("reset.css");
+
+/* Header */
+@import url("header.css");
+
+/* Hero */
+@import url("hero.css");
+
+/* Servicios */
+@import url("services.css");
+
+/* Carrusel */
+@import url("carousel.css");
+
+/* Beneficios */
+@import url("benefits.css");
+
+/* Call To Action */
+@import url("cta.css");
+
+/* Footer */
+@import url("footer.css");
+
+/* Modal */
+@import url("modal.css");
+
+/* Responsive */
+@import url("responsive.css");

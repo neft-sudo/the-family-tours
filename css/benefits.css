@@ -1,0 +1,160 @@
+/*
+==================================================
+THE FAMILY TOURS
+BENEFITS
+==================================================
+*/
+
+.benefits{
+    position:relative;
+    background:linear-gradient(
+        135deg,
+        var(--primary-dark),
+        #12361c
+    );
+    overflow:hidden;
+}
+
+/* FONDO DECORATIVO */
+.benefits::before{
+    content:"";
+    position:absolute;
+    top:-220px;
+    left:-220px;
+    width:500px;
+    height:500px;
+    border-radius:50%;
+    background:rgba(255,255,255,.03);
+}
+
+.benefits::after{
+    content:"";
+    position:absolute;
+    right:-180px;
+    bottom:-180px;
+    width:420px;
+    height:420px;
+    border-radius:50%;
+    background:rgba(255,255,255,.04);
+}
+
+/* GRID */
+.benefits-grid{
+    position:relative;
+    z-index:2;
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:28px;
+    margin-top:70px;
+}
+
+/* CARD */
+.benefit-card{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    border-radius:22px;
+    padding:40px 20px;
+    text-align:center;
+    transition:var(--transition);
+}
+
+.benefit-card:hover{
+    transform:translateY(-10px);
+    background:rgba(255,255,255,.12);
+    box-shadow:0 18px 40px rgba(0,0,0,.25);
+}
+
+/* CIRCULO DEL ICONO */
+.benefit-icon{
+    width:85px;
+    height:85px;
+    margin:0 auto 25px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#ffffff; /* Fondo blanco limpio para los íconos verdes */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition:var(--transition);
+    overflow:hidden;
+}
+
+.benefit-card:hover .benefit-icon{
+    transform:scale(1.08);
+}
+
+/* IMAGEN DEL ICONO */
+.benefit-icon img{
+    width:54px;
+    height:54px;
+    object-fit:contain;
+    mix-blend-mode:multiply; /* Elimina fondo de la imagen */
+}
+
+/* TEXTOS */
+.benefit-card h3{
+    color:var(--white);
+    margin-bottom:18px;
+    font-size:1.15rem;
+}
+
+.benefit-card p{
+    color:rgba(255,255,255,.78);
+    font-size:.92rem;
+    line-height:1.8;
+}
+
+/* ANIMACIÓN */
+.benefit-card{
+    opacity:0;
+    transform:translateY(35px);
+    animation:benefitFade .8s ease forwards;
+}
+
+.benefit-card:nth-child(1){ animation-delay:.10s; }
+.benefit-card:nth-child(2){ animation-delay:.20s; }
+.benefit-card:nth-child(3){ animation-delay:.30s; }
+.benefit-card:nth-child(4){ animation-delay:.40s; }
+.benefit-card:nth-child(5){ animation-delay:.50s; }
+
+@keyframes benefitFade{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+    .benefits-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+
+@media(max-width:768px){
+    .benefits-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:20px;
+    }
+
+    .benefit-card{
+        padding:30px 18px;
+    }
+
+    .benefit-icon{
+        width:75px;
+        height:75px;
+    }
+    
+    .benefit-icon img{
+        width:46px;
+        height:46px;
+    }
+}
+
+@media(max-width:576px){
+    .benefits-grid{
+        grid-template-columns:1fr;
+    }
+}

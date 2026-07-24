@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- ======================================================
+        CONFIGURACIÓN GENERAL
+    ======================================================= -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Family Tours | Aventuras en Familia</title>
+    
+    <meta name="description" content="Explora República Dominicana junto a The Family Tours. Excursiones familiares, ecoturismo, playas, montañas y experiencias inolvidables.">
+    <meta name="keywords" content="Excursiones, Turismo, República Dominicana, Familia, Buggies, Playa, Senderismo">
+    <meta name="author" content="The Family Tours">
+
+    <!-- ======================================================
+        GOOGLE FONTS
+    ======================================================= -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- ======================================================
+        CSS
+    ======================================================= -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- ======================================================
+        HEADER
+    ======================================================= -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            
+            <!-- Logo -->
+            <a href="#inicio" class="logo">
+                <img src="assets/img/logo.png" alt="The Family Tours">
+            </a>
+
+            <!-- Navegación -->
+            <nav class="navbar" id="navbar">
+                <ul class="nav-list">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Experiencias</a></li>
+                    <li><a href="#destinos">Destinos</a></li>
+                    <li><a href="#contacto">Reservar</a></li>
+                </ul>
+            </nav>
+
+            <!-- Botón WhatsApp -->
+            <a href="#" id="headerWhatsapp" class="btn btn-whatsapp">
+                Escríbenos
+            </a>
+
+            <!-- Menú móvil -->
+            <button id="menuButton" class="menu-button">
+                ☰
+            </button>
+        </div>
+    </header>
+
+    <!-- ======================================================
+        HERO
+    ======================================================= -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-badge">Turismo Familiar en República Dominicana</span>
+            
+            <h1>AVENTURAS INOLVIDABLES EN FAMILIA. SEGUROS, JUNTOS, EN RD.</h1>
+            
+            <p>
+                Vive experiencias únicas junto a quienes más quieres.
+                Descubre playas, montañas, ríos, senderos y excursiones
+                diseñadas especialmente para disfrutar en familia.
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="#" id="heroWhatsapp" class="btn btn-primary">Reservar por WhatsApp</a>
+                <a href="#contacto" class="btn btn-outline">Contáctanos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================
+        CONTENIDO PRINCIPAL
+    ======================================================= -->
+    <main>
+
+        <!-- ==========================================
+            SERVICIOS
+        =========================================== -->
+        <section id="servicios" class="services">
+            <div class="container">
+                <div class="section-title">
+                    <span>EXPERIENCIAS</span>
+                    <h2>¿Qué hacemos?</h2>
+                    <p>Organizamos excursiones seguras, emocionantes y adaptadas para toda la familia.</p>
+                </div>
+                
+                <!-- Este contenedor se llena desde config.js a través de main.js -->
+                <div id="servicesGrid" class="services-grid"></div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+            DESTINOS (CARRUSEL)
+        =========================================== -->
+        <section id="destinos" class="destinations">
+            <div class="container">
+                <div class="section-title text-center">
+                    <span>DESTINOS</span>
+                    <h2>Explora nuestros destinos</h2>
+                    <p>Las locaciones más impresionantes listas para tu próxima aventura.</p>
+                </div>
+                
+                <!-- Estructura del carrusel interactivo -->
+                <div class="carousel-container">
+                    <button class="carousel-arrow prev">❮</button>
+                    <!-- El carrusel se llena dinámicamente con JavaScript -->
+                    <div class="carousel"></div>
+                    <button class="carousel-arrow next">❯</button>
+                </div>
+                
+                <!-- Puntos de navegación dinámicos -->
+                <div class="carousel-dots"></div>
+                
+                <!-- Caja de información dinámica -->
+                <div class="destination-info">
+                    <div>
+                        <h3 id="destination-name">Cargando destino...</h3>
+                        <p id="destination-description"></p>
+                        <div class="destination-meta">
+                            <span id="destination-difficulty"></span>
+                            <span id="destination-bring"></span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="destination-price">
+                            <small>Desde</small>
+                            <strong id="destination-price"></strong>
+                        </div>
+                        <div class="destination-action mt-1">
+                            <button class="btn btn-primary open-modal">Reservar ahora</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+            BENEFICIOS
+        =========================================== -->
+        <section class="benefits">
+            <div class="container">
+                <div class="section-title light">
+                    <span>VENTAJAS</span>
+                    <h2>¿Por qué elegirnos?</h2>
+                    <p>Nuestra prioridad es la seguridad, el disfrute y la comodidad de tu familia.</p>
+                </div>
+                
+                <!-- Este contenedor se llena desde config.js a través de main.js -->
+                <div class="benefits-grid"></div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+            CALL TO ACTION
+        =========================================== -->
+        <section class="cta">
+            <div class="container cta-wrapper">
+                <div class="cta-left">
+                    <span>Contacto</span>
+                    <h2>¿Listo para tu próxima aventura familiar?</h2>
+                    <p>Ponte en contacto con nuestro equipo de expertos y armemos juntos la experiencia perfecta adaptada a tus necesidades y las de tus seres queridos.</p>
+                </div>
+                
+                <div class="cta-right">
+                    <div class="contact-card">
+                        <h3>Atención Personalizada</h3>
+                        <p>Te asesoramos para elegir la mejor ruta según las edades y preferencias de tu grupo familiar.</p>
+                        <button class="btn btn-primary open-modal">Solicitar información</button>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h3>Asesoría Rápida</h3>
+                        <p>Escríbenos directamente vía WhatsApp para una respuesta ágil e inmediata.</p>
+                        <a href="#" id="ctaWhatsapp" class="btn btn-secondary btn-whatsapp">Ir a WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ======================================================
+        FOOTER
+    ======================================================= -->
+    <footer id="contacto" class="footer">
+        <div class="container">
+            <div class="footer-container">
+                
+                <div class="footer-about">
+                    <img src="assets/img/logo.png" alt="The Family Tours" class="footer-logo">
+                    <p>Creamos aventuras familiares inolvidables combinando naturaleza, seguridad y experiencias auténticas en República Dominicana.</p>
+                    <div class="footer-social">
+                        <a href="#">IG</a>
+                        <a href="#">FB</a>
+                        <a href="#">TW</a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Experiencias</a></li>
+                        <li><a href="#destinos">Destinos</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Soporte</h3>
+                    <ul>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contacto</h3>
+                    <ul>
+                        <li>📍 República Dominicana</li>
+                        <li>✉️ info@thefamilytours.com</li>
+                        <li>📞 +1 (809) 000-0000</li>
+                    </ul>
+                </div>
+                
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Family Tours. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================================================
+        MODAL DE RESERVA (ACTUALIZADO)
+    ======================================================= -->
+    <div class="modal" id="reservation-modal">
+        <div class="modal-content">
+            <button class="modal-close">×</button>
+            
+            <div class="modal-header">
+                <h2>Reservar Experiencia</h2>
+                <p>Completa tus datos y finaliza la reserva por WhatsApp.</p>
+            </div>
+            
+            <form id="reservation-form" class="modal-form">
+                <div class="form-group">
+                    <label for="name">Nombre completo</label>
+                    <input type="text" id="name" placeholder="Ej. Carlos Mendoza" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="people">Cantidad de personas</label>
+                    <input type="number" id="people" value="1" min="1" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="reservation-date">Fecha estimada / Tipo</label>
+                    <select id="reservation-date" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="Próximo fin de semana">Próximo fin de semana</option>
+                        <option value="Dentro de 15 días">Dentro de 15 días</option>
+                        <option value="Próximo mes">Próximo mes</option>
+                        <option value="Servicio para grupo privado">Servicio para grupo privado</option>
+                    </select>
+                </div>
+
+                <!-- Cuadro oculto por defecto -->
+                <div class="form-group" id="custom-details-group" style="display: none;">
+                    <label for="custom-details">Detalles del servicio</label>
+                    <textarea id="custom-details" placeholder="Favor detallar servicio deseado" rows="3" style="width:100%; border:1px solid #ddd; border-radius:12px; padding:12px 16px; font-size:15px; outline:none; font-family:inherit; transition:.3s; resize:vertical;"></textarea>
+                </div>
+                
+                <div class="modal-total mt-1">
+                    <span>Total estimado:</span>
+                    <strong id="reservation-total">$0</strong>
+                </div>
+                
+                <button type="submit" class="btn btn-primary modal-submit">Enviar reserva por WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ======================================================
+        SCRIPTS
+    ======================================================= -->
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/modal.js"></script>
+    
+    <!-- Script para los enlaces estáticos de WhatsApp -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            if (typeof SITE_CONFIG !== 'undefined') {
+                const phone = SITE_CONFIG.company.whatsapp;
+                const message = encodeURIComponent("Hola The Family Tours 👋, me gustaría obtener más información sobre sus excursiones.");
+                const whatsappUrl = `https://wa.me/${phone}?text=${message}`;
+
+                // Recolectar botones directos
+                const headerBtn = document.querySelector("#headerWhatsapp");
+                const heroBtn = document.querySelector("#heroWhatsapp");
+                const ctaBtn = document.querySelector("#ctaWhatsapp");
+
+                // Asignar el href
+                if (headerBtn) { headerBtn.href = whatsappUrl; headerBtn.target = "_blank"; }
+                if (heroBtn) { heroBtn.href = whatsappUrl; heroBtn.target = "_blank"; }
+                if (ctaBtn) { ctaBtn.href = whatsappUrl; ctaBtn.target = "_blank"; }
+            }
+        });
+    </script>
+</body>
+</html>
